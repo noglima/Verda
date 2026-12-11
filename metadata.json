@@ -1,0 +1,8 @@
+{
+  "name": "Verda — Controle Financeiro Pessoal",
+  "description": "Entenda seu dinheiro, organize suas escolhas e construa seu futuro financeiro. Plataforma completa de controle financeiro pessoal, planejamento, metas de investimento e educação financeira.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
